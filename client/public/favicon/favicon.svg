@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bootstrap favicon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g)"/>
+  <path d="M23 18h11c7.2 0 12 3.8 12 9.6 0 3.6-1.8 6.1-4.9 7.3 4.2 1.1 6.9 4.2 6.9 8.7 0 7.2-5.5 11.4-13.6 11.4H23V18zm10.6 14.1c3.7 0 6.1-1.6 6.1-4.4s-2.2-4.1-5.9-4.1h-4.4v8.5h4.2zm.8 17c4.3 0 6.9-1.8 6.9-5.1s-2.5-4.8-6.7-4.8h-5.2v9.9h5z" fill="#e2e8f0"/>
+</svg>

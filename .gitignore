@@ -1,0 +1,39 @@
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+.history/
+*.iml
+
+# Node / pnpm
+node_modules/
+.pnpm-store/
+client/dist/
+package-lock.json
+yarn.lock
+*.log
+
+# Go
+bin/
+tmp/
+*.test
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Tooling / local metadata
+.worktrees/
+.serena/
+CLAUDE.local.md

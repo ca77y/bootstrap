@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-label="Example logo mark">
+  <defs>
+    <linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="12" width="72" height="72" rx="18" fill="url(#logo-g)"/>
+  <path d="M26 30h26c10 0 17 5 17 13 0 5-3 9-8 11 6 2 10 6 10 12 0 10-8 16-20 16H26V30zm24 20c5 0 8-2 8-6s-3-6-8-6H37v12h13zm1 24c6 0 10-3 10-8s-4-7-10-7H37v15h14z" fill="#e2e8f0"/>
+  <text x="92" y="61" fill="#0f172a" font-size="36" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ProjectName</text>
+</svg>

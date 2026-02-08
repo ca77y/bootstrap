@@ -1,0 +1,14 @@
+{
+  "name": "Bootstrap Client",
+  "short_name": "Bootstrap",
+  "icons": [
+    {
+      "src": "/favicon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#0f172a",
+  "background_color": "#f4f6fb",
+  "display": "standalone"
+}
